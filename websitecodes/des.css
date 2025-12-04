@@ -1,0 +1,291 @@
+/*The design*/
+
+
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+
+    
+    
+    background-image: url(bac.jpg);
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 90%;
+    
+
+}
+
+.title {
+
+    padding: 20px;
+    font-size: 50px;
+    
+}
+
+.pic {
+
+    height: 100px;
+    width: 100px;
+    border: solid;
+    border-color: whitesmoke;
+    background-position: center;
+    background-size: cover;
+    border-radius: 100%;
+    padding: 0;
+    
+}
+
+
+
+.nav {
+
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    color: aliceblue;
+    margin: 0;
+    width: 100%;
+    background: linear-gradient(rgb(42, 67, 42), rgb(62, 123, 62), rgb(23, 154, 23));
+}
+
+.nav-list {
+    width: 100%;
+    text-align: right;
+    
+}
+
+.nav-list ul {
+
+    display: inline-flex;
+    justify-content: right;
+    width: 100%;
+    gap: 2rem;
+    padding: 36px;
+}
+
+.nav-list li {
+   
+    list-style-type: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    
+    
+}
+
+.nav-list a {
+
+    text-decoration: none;
+    color: aliceblue;
+    cursor: pointer;
+}
+
+.nav-list a:hover {
+    color: aquamarine;
+    box-shadow: inset;
+    
+
+}
+
+#list:hover {
+
+    animation: line 1s ease-in-out infinite;
+    color: rgb(116, 158, 94);
+    text-decoration: underline;
+}
+
+@keyframes line {
+    0%,100% {transform: scale(100%);}
+    50% {transform: scale(95%);}
+    
+}
+
+.bbg {
+
+    z-index: -1;
+    position: absolute;
+    margin: auto;
+    
+}
+
+.main .hmain {
+
+    font-family: sans-serif;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    margin-left: 2em;
+}
+
+.main #hmainp {
+
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 2rem;
+}
+
+.main .contentt {
+
+    font-family: sans-serif;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 2em;
+}
+
+#content {
+    display: grid;
+    grid-template-areas: "content";
+    grid-template-columns:2fr 2fr;
+    grid-area: content;
+    grid-template-rows: 1fr auto 1fr ;
+    height: 150vh;
+    gap: 10px;
+    margin-top: 5px;
+    margin: 3em;
+    padding: 2rem;
+    color: aliceblue;
+    background: url("bbg.png");
+    background-position: center;
+    border-radius: 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+
+
+}
+
+p.botdesc {
+
+    margin-bottom: 30px;
+}
+
+#content .grd1,.grd2,.grd3,.grd4 {
+
+    border-style: solid;
+    border-radius: 10px;
+    background-color: rgb(0, 0, 0);
+}
+
+.grd1,.grd2,.grd3,.grd4 #dec {
+
+    padding: 1em;
+    
+    
+    
+
+}
+
+p#dec {
+
+    font-weight: bold;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#content .grd1 {
+    background: url(bbg.png);
+    background-color: antiquewhite;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-size: cover;
+       
+}
+
+
+.grd1 .arrow {
+
+    display: flex;
+    margin: 250px auto auto auto;
+    justify-content: end;
+    cursor: default;
+    
+    
+
+}
+
+.arrow a {
+
+    text-decoration: none;
+    color: white;
+    
+    font-size: 50px;
+    
+}
+
+.arrow a:hover {
+
+    color: green;
+    cursor: pointer;
+    
+
+
+}
+
+.grd1 .lear {
+
+    padding-top: 22px;
+    padding-right: 5px;
+}
+
+
+
+
+
+footer {
+    justify-content: center;
+    align-items: center;
+    display: block;
+    width: 100%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    max-width: 100%;
+    max-height: 100em;
+    height: 50px;
+    background: black;
+}
+
+.bot {
+    text-align: center;
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: center;
+    color: aliceblue;
+    gap: 5px;
+    padding: 16px;
+    width: 100%;
+ 
+    
+}
+
+.bot #cpy {
+
+    color: rgb(255, 255, 255);
+    font-size: small;
+    padding: 0;
+    
+}
+
+#cpy a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+
+#cpy a:hover {
+    color: red;
+}
+
+.bot #ppp {
+    font-size: small;
+    padding: 0;
+}
